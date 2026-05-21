@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UI Kit</title>
+
+<link rel="stylesheet" href="css/reset.css">
+<link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="navbar__logo">UI Kit</div>
+
+  <button class="navbar__toggle">☰</button>
+
+  <ul class="navbar__menu">
+    <li>Home</li>
+    <li>Components</li>
+    <li>Contacts</li>
+  </ul>
+</nav>
+
+<div class="container">
+
+  <h1>UI Kit Documentation</h1>
+
+  <section>
+    <h2>Buttons</h2>
+
+    <button class="button button--primary button--small">
+      Small
+    </button>
+
+    <button class="button button--secondary button--medium">
+      Medium
+    </button>
+
+    <button class="button button--disabled button--large">
+      Large
+    </button>
+  </section>
+
+  <section>
+<section>
+<h2>Input</h2>
+<div class="input">
+<span>🔍</span>
+<input class="input__field" type="text" placeholder="Search">
+</div>
+<p class="input__error">Invalid input</p>
+</section>
+
+  <section>
+    <h2>Cards</h2>
+
+    <div class="grid">
+      <div class="card card--medium">
+        <img
+          class="card__image"
+          src="https://picsum.photos/400/200"
+          alt=""
+        >
+
+        <div class="card__content">
+          <h3>Card title</h3>
+          <p>Card text</p>
+</div>
+</div>
+
+<div class="card card--small">
+<div class="card__content">
+<h3>No image card</h3>
+<p>Card without image</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<script src="js/menu.js"></script>
+
+</body>
+</html>

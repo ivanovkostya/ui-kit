@@ -1,0 +1,20 @@
+@use 'variables';
+
+.input {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: variables.$border-radius;
+  padding: 8px;
+
+  &__field {
+    border: none;
+    outline: none;
+    width: 100%;
+  }
+
+  &__error {
+    color: red;
+    font-size: 14px;
+  }
+}
